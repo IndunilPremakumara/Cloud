@@ -1,0 +1,25 @@
+# Ignore Hadoop installation
+hadoop/
+hadoop-3.4.1/
+hadoop-3.3.6/
+*.tar.gz
+*.tar.gz.1
+
+# Ignore dataset
+KDDTrain+.txt
+KDDTest+.txt
+*.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore temporary files
+tmp/
+*.tmp
+*.jar
+
+# Ignore Hadoop logs
+logs/
+*.log

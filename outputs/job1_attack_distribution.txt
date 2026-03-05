@@ -1,0 +1,5 @@
+DoS_Attack	45927
+Probe_Attack	11656
+R2L_Attack	995
+U2R_Attack	52
+normal	67343

@@ -1,0 +1,6 @@
+icmp,attack	6982
+icmp,normal	1309
+tcp,attack	49089
+tcp,normal	53600
+udp,attack	2559
+udp,normal	12434
